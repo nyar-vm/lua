@@ -1,8 +1,5 @@
 import { createRequire } from 'node:module';
-import { existsSync } from 'node:fs';
 import { arch, platform } from 'node:os';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 
 /** Kind and byte span of a lexical or syntax leaf. */
 export type TokenSpan = {
@@ -44,7 +41,6 @@ type LuaNativeAddon = {
     luaHighlight(source: string): HighlightSpan[];
 };
 
-const pkgRoot = path.dirname(fileURLToPath(import.meta.url));
 const require = createRequire(import.meta.url);
 
 /** Host triple used for platform-named native binaries (`lua.<triple>.node`). */
@@ -77,44 +73,42 @@ export function hostPlatformKey(): string {
     return `${platform()}-${arch()}`;
 }
 
+/** Platform binding package for the host (`@nyar/lua-<short>`). */
+function platformPackageName(): string {
+    return `@nyar/lua-${platformShort()}`;
+}
+
+/** Shape of the platform package entry (`index.mjs`: default binding + `nativePath`). */
+type PlatformModule = {
+    default?: LuaNativeAddon;
+    nativePath?: string;
+};
+
 /**
- * Resolve native `.node` via the platform optionalDependency (`@nyar/lua-<short>`).
+ * Load the platform package through Node module resolution only — the `.node`
+ * is a module, so there is no fs candidate probing here.
+ */
+function loadPlatformModule(): PlatformModule {
+    const packageName = platformPackageName();
+    try {
+        return require(packageName) as PlatformModule;
+    } catch (error) {
+        const reason = error instanceof Error ? error.message : String(error);
+        throw new Error(`lua native addon not installed for ${packageName} (host ${hostPlatformKey()}). Run: node scripts/build-napi.mjs napi\n${reason}`);
+    }
+}
+
+/**
+ * Native `.node` path for child-process handoff (`<NAME>_NATIVE`-style env).
  *
  * `LUA_NATIVE` overrides resolution: used to validate a freshly built addon.
  */
 export function resolveNativePath(): string {
     const override = process.env.LUA_NATIVE;
     if (override && override.trim().length > 0) return override;
-    const triple = platformTriple();
-    const short = platformShort(triple);
-    const packageName = `@nyar/lua-${short}`;
-    const binary = nativeBinaryName(triple);
-    const candidates: string[] = [];
-
-    try {
-        const pkgJson = require.resolve(`${packageName}/package.json`);
-        const pkgDir = path.dirname(pkgJson);
-        candidates.push(path.join(pkgDir, 'lib', binary));
-        candidates.push(path.join(pkgDir, binary));
-    } catch {
-        /* optional dep not installed */
-    }
-
-    // dist/native.js → package root → packages → lua.ts → platforms
-    candidates.push(path.join(pkgRoot, '..', '..', '..', 'platforms', `lua-${short}`, 'lib', binary));
-    candidates.push(path.join(pkgRoot, '..', '..', '..', 'platforms', `lua-${short}`, binary));
-    candidates.push(path.join(pkgRoot, '..', '..', '..', '..', 'node_modules', packageName, 'lib', binary));
-    candidates.push(path.join(pkgRoot, '..', '..', '..', '..', 'node_modules', packageName, binary));
-
-    for (const candidate of candidates) {
-        if (existsSync(candidate)) return candidate;
-    }
-
-    throw new Error(
-        `lua native addon not found for ${packageName}. Run: node scripts/build.mjs napi\n` +
-        `Looked in:\n${candidates.map((c) => `  - ${c}`).join('\n')}\n` +
-        `(host ${hostPlatformKey()})`,
-    );
+    const nativePath = loadPlatformModule().nativePath;
+    if (!nativePath) throw new Error(`${platformPackageName()} does not export \`nativePath\``);
+    return nativePath;
 }
 
 let nativeAddon: LuaNativeAddon | undefined;
@@ -122,7 +116,13 @@ let nativeAddon: LuaNativeAddon | undefined;
 /** Load the lua-napi binding for the current platform. */
 export function loadNative(): LuaNativeAddon {
     if (nativeAddon) return nativeAddon;
-    nativeAddon = require(resolveNativePath()) as LuaNativeAddon;
+    const override = process.env.LUA_NATIVE;
+    if (override && override.trim().length > 0) {
+        nativeAddon = require(override) as LuaNativeAddon;
+        return nativeAddon;
+    }
+    const platform = loadPlatformModule();
+    nativeAddon = (platform.default ?? platform) as LuaNativeAddon;
     return nativeAddon;
 }
 
