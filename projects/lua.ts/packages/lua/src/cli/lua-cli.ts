@@ -1,11 +1,12 @@
-import { readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import type { Cli, ParsedOptions } from '@vmz/commander';
 import { createCli } from '@vmz/commander';
 
-import { check, highlight, parse, tokens, version } from '../native.ts';
+import { check, compileNative, highlight, parse, tokens, version } from '../native.ts';
+import type { LuaAbiSignatureInput } from '../native.ts';
 
 const localesRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../locales');
 
@@ -106,7 +107,72 @@ function buildLuaCli(): Cli {
             return 0;
         });
 
+    cli.command('compile', 'cli.cmd.compile')
+        .option('--signature <spec...>', 'cli.opt.signature')
+        .option('--target <triple>', 'cli.opt.target')
+        .option('--out-dir <dir>', 'cli.opt.outDir')
+        .action((options: ParsedOptions) => {
+            const file = sourcePath(options);
+            if (!file) {
+                console.error('missing <file>');
+                return 2;
+            }
+            try {
+                const signatures = parseSignatures(options.signature);
+                const target = typeof options.target === 'string' ? options.target : hostCanonicalTarget();
+                const outDirOption = options['out-dir'];
+                const outDir = typeof outDirOption === 'string' ? path.resolve(outDirOption) : path.join(path.dirname(file), 'dist-native');
+                const artifact = compileNative(readFileSync(file, 'utf8'), signatures, target);
+                mkdirSync(outDir, { recursive: true });
+                const output = path.join(outDir, `${path.basename(file, path.extname(file))}${artifact.extension}`);
+                writeFileSync(output, artifact.bytes);
+                writeFileSync(`${output}.json`, `${JSON.stringify({
+                    schemaVersion: 1,
+                    target: artifact.target,
+                    artifact: path.basename(output),
+                    exports: artifact.exports,
+                }, null, 2)}\n`);
+                console.log(output);
+                return 0;
+            } catch (error) {
+                console.error(error instanceof Error ? error.message : String(error));
+                return 1;
+            }
+        });
+
     return cli;
+}
+
+function parseSignatures(value: string | boolean | string[] | undefined): LuaAbiSignatureInput[] {
+    if (value === undefined) throw new Error('missing --signature name=number,number->number for every function');
+    const specs = Array.isArray(value) ? value : [String(value)];
+    return specs.map((spec) => {
+        const match = /^([A-Za-z_][A-Za-z0-9_]*)=([a-z0-9_,]*)->([a-z0-9_]+)(?::internal)?$/.exec(spec);
+        if (!match) throw new Error(`invalid signature \`${spec}\`; expected name=number,boolean->number[:internal]`);
+        const [, name, parameters, returns] = match;
+        const exported = !spec.endsWith(':internal');
+        return {
+            name,
+            parameters: parameters.length === 0 ? [] : parameters.split(',').map(parseCarrier),
+            returns: parseCarrier(returns),
+            exported,
+        };
+    });
+}
+
+function parseCarrier(value: string): 'number' | 'boolean' {
+    if (value === 'number' || value === 'f64') return 'number';
+    if (value === 'boolean' || value === 'bool') return 'boolean';
+    throw new Error(`unsupported Lua ABI carrier \`${value}\``);
+}
+
+function hostCanonicalTarget(): string {
+    switch (`${process.platform}-${process.arch}`) {
+        case 'win32-x64': return 'x86_64-pc-windows-msvc';
+        case 'linux-x64': return 'x86_64-unknown-linux-gnu';
+        default:
+            throw new Error(`native AOT is not implemented for ${process.platform}-${process.arch}; pass --target explicitly`);
+    }
 }
 
 /** Parse argv and run the Lua CLI (@vmz/commander; capabilities via lua-napi). */

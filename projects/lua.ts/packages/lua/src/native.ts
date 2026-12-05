@@ -32,6 +32,30 @@ export type HighlightSpan = {
     kind: 'keyword' | 'string' | 'number' | 'comment' | 'macro' | 'identifier' | 'operator' | string;
 };
 
+/** Explicit ABI fact for one Lua function. */
+export type LuaAbiSignatureInput = {
+    name: string;
+    parameters: Array<'number' | 'boolean' | 'f64' | 'bool'>;
+    returns: 'number' | 'boolean' | 'f64' | 'bool';
+    exported: boolean;
+};
+
+/** Frozen C ABI signature of one compiled export. */
+export type LuaNativeExportInfo = {
+    name: string;
+    parameters: string[];
+    parameterNames: string[];
+    returns: string;
+};
+
+/** Result of native AOT compilation. */
+export type LuaNativeCompileOutcome = {
+    bytes: Uint8Array;
+    extension: string;
+    exports: LuaNativeExportInfo[];
+    target: string;
+};
+
 /** Structured capability surface exported by `lua-napi`. */
 type LuaNativeAddon = {
     luaVersion(): string;
@@ -39,6 +63,7 @@ type LuaNativeAddon = {
     luaTokens(source: string): TokenSpan[];
     luaCheck(source: string): string[];
     luaHighlight(source: string): HighlightSpan[];
+    luaCompileNative(source: string, signatures: LuaAbiSignatureInput[], target: string): LuaNativeCompileOutcome;
 };
 
 const require = createRequire(import.meta.url);
@@ -149,4 +174,9 @@ export function check(source: string): string[] {
 /** Keyword/string/number/comment/macro/identifier/operator spans. */
 export function highlight(source: string): HighlightSpan[] {
     return loadNative().luaHighlight(source);
+}
+
+/** Compile Lua to a native C ABI library with explicit function signatures. */
+export function compileNative(source: string, signatures: LuaAbiSignatureInput[], target: string): LuaNativeCompileOutcome {
+    return loadNative().luaCompileNative(source, signatures, target);
 }

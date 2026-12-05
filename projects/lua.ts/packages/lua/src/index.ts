@@ -18,13 +18,14 @@ export const PACKAGE_NAME = pkg.name;
 export const PACKAGE_VERSION = pkg.version;
 
 /** Commands provided after installation. */
-export const COMMANDS = ['lua'] as const;
+export const COMMANDS = ['lua', 'luac'] as const;
 
 /** Command name. */
 export type Command = (typeof COMMANDS)[number];
 
 export {
     check,
+    compileNative,
     highlight,
     loadNative,
     nativeBinaryName,
@@ -35,6 +36,9 @@ export {
     tokens,
     version,
     type HighlightSpan,
+    type LuaAbiSignatureInput,
+    type LuaNativeCompileOutcome,
+    type LuaNativeExportInfo,
     type ParseOutcome,
     type SyntaxNode,
     type TokenSpan,

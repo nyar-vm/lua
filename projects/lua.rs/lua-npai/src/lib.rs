@@ -18,6 +18,11 @@ use language_lua::{
 };
 use napi_derive::napi;
 
+/// Native AOT projection: explicit signatures in, assembled library bytes out.
+pub mod aot;
+
+pub use aot::{LuaAbiSignatureInput, LuaNativeCompileOutcome, LuaNativeExportInfo, lua_compile_native};
+
 /// Kind and byte span of a lexical or syntax leaf.
 #[napi(object)]
 pub struct TokenSpan {

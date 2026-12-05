@@ -5,5 +5,9 @@
     "cli.cmd.tokens": "List lexical tokens with byte spans.",
     "cli.cmd.check": "Report parser diagnostics for one or more Lua files.",
     "cli.cmd.highlight": "List keyword/string/number/comment/macro/identifier/operator spans.",
+    "cli.cmd.compile": "AOT-compile scalar functions to a native C ABI shared library.",
+    "cli.opt.signature": "Explicit ABI fact: name=number,boolean->number (append :internal for helpers).",
+    "cli.opt.target": "Canonical target triple (for example x86_64-pc-windows-msvc).",
+    "cli.opt.outDir": "Directory for the native library and export manifest.",
     "cli.opt.json": "Print machine-readable JSON."
 }
