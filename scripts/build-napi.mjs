@@ -2,8 +2,8 @@
 /**
  * `lua-napi` native binding build entry.
  *
- * Builds `packages/lua.rs/lua-npai` only, then copies the artifact into
- * `packages/lua.ts/platforms/lua-<short>/lib/lua.<triple>.node`.
+ * Builds `projects/lua.rs/lua-npai` only, then copies the artifact into
+ * `projects/lua.ts/platforms/lua-<short>/lib/lua.<triple>.node`.
  *
  * Usage:
  *   node scripts/build.mjs napi
@@ -96,11 +96,11 @@ function buildNapi(opts) {
         const host = hostTriple();
         const profile = release ? ['--release'] : [];
         const targetArgs = target.triple === host ? [] : ['--target', target.triple];
-        console.log(`\n→ ${target.triple} → packages/lua.ts/platforms/${target.packageDir}`);
+        console.log(`\n→ ${target.triple} → projects/lua.ts/platforms/${target.packageDir}`);
         run('cargo', ['build', ...profile, ...targetArgs, '-p', 'lua-napi']);
 
         const source = findNativeArtifact(target.triple, release, 'lua_napi');
-        const destination = join(ROOT, 'packages', 'lua.ts', 'platforms', target.packageDir, 'lib', `lua.${target.npmTriple}.node`);
+        const destination = join(ROOT, 'projects', 'lua.ts', 'platforms', target.packageDir, 'lib', `lua.${target.npmTriple}.node`);
         mkdirSync(dirname(destination), { recursive: true });
         copyFileSync(source, destination);
         console.log(`  copied lib/lua.${target.npmTriple}.node`);

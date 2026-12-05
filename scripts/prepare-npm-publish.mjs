@@ -12,7 +12,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const TS_ROOT = join(ROOT, 'packages', 'lua.ts');
+const TS_ROOT = join(ROOT, 'projects', 'lua.ts');
 const CHECK_ONLY = process.argv.includes('--check');
 
 function packageDirs() {

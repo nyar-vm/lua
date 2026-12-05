@@ -6,17 +6,17 @@
 Boost language.lua / data.text.lua
         │  pure Rust parsing, lexing, highlighting
         ▼
-packages/lua.rs/lua-npai  (crate lua-napi, cdylib + rlib)
+projects/lua.rs/lua-npai  (crate lua-napi, cdylib + rlib)
         │  N-API objects: parse tree, token spans, diagnostics, highlight spans
         ▼
-packages/lua.ts/platforms/lua-<platform>/lib/lua.<triple>.node
+projects/lua.ts/platforms/lua-<platform>/lib/lua.<triple>.node
         │  prebuilt addon selected by host OS/arch
         ▼
 @nyar/lua (native.ts → CLI + API) · @nyar/lua-harness
 ```
 
 The homepage (`@nyar/lua-homepage`) is a separate VMZ application. Its user docs
-are Markdown under `packages/lua.ts/homepage/documents/` and mount at `/d/`.
+are Markdown under `projects/lua.ts/homepage/documents/` and mount at `/d/`.
 
 ## Ownership boundary
 

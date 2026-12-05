@@ -9,7 +9,7 @@ Guidance for AI agents working in this repository. Humans should start with
 highlighter are owned by Boost `language.lua` / `data.text.lua`. This repository
 owns only:
 
-- the `lua-napi` Node-API addon (`packages/lua.rs/lua-npai`);
+- the `lua-napi` Node-API addon (`projects/lua.rs/lua-npai`);
 - the prebuilt platform packages;
 - the npm packages (`@nyar/lua`, `@nyar/lua-harness`, `@nyar/lua-skills`);
 - the VMZ homepage and its multilingual user docs.
@@ -25,7 +25,7 @@ to a Lua runtime; this repository is read-only language tooling.
    fallbacks in Rust or JavaScript. Extend Boost and bump the pinned revision.
 4. Rust and npm dependencies are pinned to the Boost revision in `Cargo.toml`.
 5. Repository content is English except translated user docs under
-   `packages/lua.ts/homepage/documents/`.
+   `projects/lua.ts/homepage/documents/`.
 6. `documentation/` is plain Markdown with no build step.
 
 ## Commands
@@ -33,6 +33,6 @@ to a Lua runtime; this repository is read-only language tooling.
 ```bash
 cargo check --workspace
 cargo test --workspace
-node scripts/build.mjs napi
+node scripts/build-napi.mjs napi
 pnpm install && pnpm build
 ```

@@ -21,8 +21,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 /** Packages that need a JS publish entry (relative to the repo root). */
 const PACKAGE_DIRS = [
-    'packages/lua.ts/packages/lua',
-    'packages/lua.ts/packages/lua-harness',
+    'projects/lua.ts/packages/lua',
+    'projects/lua.ts/packages/lua-harness',
 ];
 
 /** Rewrite only relative specifiers: `'./x.ts'`, `"../x.ts"` → `.js`. */

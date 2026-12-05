@@ -33,8 +33,8 @@ cargo test --workspace
 pnpm install --frozen-lockfile
 pnpm build:js
 pnpm --filter @nyar/lua-homepage run build
-node scripts/build.mjs napi
-node packages/lua.ts/packages/lua/bin/lua.mjs version
+node scripts/build-napi.mjs napi
+node projects/lua.ts/projects/lua/bin/lua.mjs version
 ```
 
 ## Common failures

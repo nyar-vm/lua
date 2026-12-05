@@ -17,12 +17,12 @@ from Boost `language.lua` / `data.text.lua`. This repository owns:
 
 | Path | Role |
 |------|------|
-| `packages/lua.rs/lua-npai` | `lua-napi` Node-API addon (Rust) |
-| `packages/lua.ts/platforms/*` | Prebuilt `.node` addons per host |
-| `packages/lua.ts/packages/lua` | Main package: CLI + API |
-| `packages/lua.ts/packages/lua-harness` | Diagnostics and tuning harness |
-| `packages/lua.ts/packages/lua-skills` | Agent guides |
-| `packages/lua.ts/homepage` | VMZ homepage and `/d/*` user docs |
+| `projects/lua.rs/lua-npai` | `lua-napi` Node-API addon (Rust) |
+| `projects/lua.ts/platforms/*` | Prebuilt `.node` addons per host |
+| `projects/lua.ts/projects/lua` | Main package: CLI + API |
+| `projects/lua.ts/projects/lua-harness` | Diagnostics and tuning harness |
+| `projects/lua.ts/projects/lua-skills` | Agent guides |
+| `projects/lua.ts/homepage` | VMZ homepage and `/d/*` user docs |
 | `documentation` | This maintainer handbook |
 | `scripts` | Native build, JS emit and publish preparation |
 
@@ -38,8 +38,8 @@ pnpm --filter @nyar/lua-homepage run build
 Smoke test:
 
 ```bash
-node packages/lua.ts/packages/lua/bin/lua.mjs version
-node packages/lua.ts/packages/lua/bin/lua.mjs parse path/to/file.lua
+node projects/lua.ts/projects/lua/bin/lua.mjs version
+node projects/lua.ts/projects/lua/bin/lua.mjs parse path/to/file.lua
 ```
 
 ## Rules of thumb

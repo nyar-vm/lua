@@ -2,7 +2,7 @@
 
 ## Crate
 
-`packages/lua.rs/lua-npai` builds the `lua-napi` crate. It is a `cdylib` for Node
+`projects/lua.rs/lua-npai` builds the `lua-napi` crate. It is a `cdylib` for Node
 and an `rlib` for tests.
 
 Dependencies come from Boost by pinned revision:
@@ -37,7 +37,7 @@ N-API converts field names to camelCase on the JS side.
 | macOS x64 | `x86_64-apple-darwin` | `lua-darwin-x64` | `lua.darwin-x64.node` |
 | macOS arm64 | `aarch64-apple-darwin` | `lua-darwin-arm64` | `lua.darwin-arm64.node` |
 
-`scripts/build.mjs` maps these automatically and copies the artifact into the
+`../scripts/build-napi.mjs` maps these automatically and copies the artifact into the
 matching `platforms/lua-<short>/lib/` directory.
 
 ## Adding an export
@@ -45,13 +45,13 @@ matching `platforms/lua-<short>/lib/` directory.
 1. Add the pure function to Boost if it does not exist.
 2. Wrap it in `lua-napi` with `#[napi]` and an English doc comment. `deny(missing_docs)`
    is enabled.
-3. Re-export it from `packages/lua.ts/packages/lua/src/native.ts` and `index.ts`.
+3. Re-export it from `projects/lua.ts/projects/lua/src/native.ts` and `index.ts`.
 4. Add a CLI command or flag only if users need it.
 5. Rebuild and run the smoke tests:
 
 ```bash
-node scripts/build.mjs napi
-node packages/lua.ts/packages/lua/bin/lua.mjs parse path/to/file.lua
+node scripts/build-napi.mjs napi
+node projects/lua.ts/projects/lua/bin/lua.mjs parse path/to/file.lua
 ```
 
 `LUA_NATIVE=/absolute/path/to/lua.node` lets you validate an addon without

@@ -20,11 +20,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@nightly
       - name: Build addon
-        run: node scripts/build.mjs napi --release
+        run: node scripts/build-napi.mjs napi --release
       - uses: actions/upload-artifact@v4
         with:
           name: native-${{ matrix.os }}
-          path: packages/lua.ts/platforms/lua-*/lib/*.node
+          path: projects/lua.ts/platforms/lua-*/lib/*.node
           if-no-files-found: error
 
   publish:
@@ -44,7 +44,7 @@ jobs:
         with:
           pattern: native-*
           merge-multiple: true
-          path: packages/lua.ts/platforms
+          path: projects/lua.ts/platforms
       - run: pnpm install --frozen-lockfile --ignore-scripts
       - run: pnpm build:js
       - run: pnpm -r publish --access public --no-git-checks

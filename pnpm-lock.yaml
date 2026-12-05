@@ -8,7 +8,7 @@ importers:
 
   .: {}
 
-  packages/lua.ts/homepage:
+  projects/lua.ts/homepage:
     dependencies:
       '@vmz/core':
         specifier: ^0.3.18
@@ -24,7 +24,7 @@ importers:
         specifier: ^5.9.0
         version: 5.9.3
 
-  packages/lua.ts/packages/lua:
+  projects/lua.ts/packages/lua:
     dependencies:
       '@vmz/commander':
         specifier: ^0.3.18
@@ -43,7 +43,7 @@ importers:
         specifier: workspace:*
         version: link:../../platforms/lua-win32-x64
 
-  packages/lua.ts/packages/lua-harness:
+  projects/lua.ts/packages/lua-harness:
     dependencies:
       '@nyar/lua':
         specifier: workspace:*
@@ -65,15 +65,15 @@ importers:
         specifier: workspace:*
         version: link:../../platforms/lua-win32-x64
 
-  packages/lua.ts/packages/lua-skills: {}
+  projects/lua.ts/packages/lua-skills: {}
 
-  packages/lua.ts/platforms/lua-darwin-arm64: {}
+  projects/lua.ts/platforms/lua-darwin-arm64: {}
 
-  packages/lua.ts/platforms/lua-darwin-x64: {}
+  projects/lua.ts/platforms/lua-darwin-x64: {}
 
-  packages/lua.ts/platforms/lua-linux-x64: {}
+  projects/lua.ts/platforms/lua-linux-x64: {}
 
-  packages/lua.ts/platforms/lua-win32-x64: {}
+  projects/lua.ts/platforms/lua-win32-x64: {}
 
 packages:
 

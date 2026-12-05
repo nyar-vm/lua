@@ -9,9 +9,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
+name = "block-buffer"
+version = "0.12.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa"
+dependencies = [
+ "hybrid-array",
+]
+
+[[package]]
 name = "boost-collection"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-collection-macro",
 ]
@@ -19,7 +28,7 @@ dependencies = [
 [[package]]
 name = "boost-collection-macro"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -29,12 +38,12 @@ dependencies = [
 [[package]]
 name = "boost-console"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 
 [[package]]
 name = "boost-fs"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-random",
 ]
@@ -42,7 +51,7 @@ dependencies = [
 [[package]]
 name = "boost-harness"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-console",
  "boost-harness-macro",
@@ -56,7 +65,7 @@ dependencies = [
 [[package]]
 name = "boost-harness-macro"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -66,7 +75,7 @@ dependencies = [
 [[package]]
 name = "boost-math"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-collection",
 ]
@@ -74,7 +83,7 @@ dependencies = [
 [[package]]
 name = "boost-random"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-math",
 ]
@@ -82,7 +91,7 @@ dependencies = [
 [[package]]
 name = "boost-source"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "serde",
 ]
@@ -90,7 +99,7 @@ dependencies = [
 [[package]]
 name = "boost-terminal"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 
 [[package]]
 name = "bytes"
@@ -105,6 +114,71 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
+name = "compiler-emitter"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "boost-collection",
+ "boost-math",
+ "compiler-planning",
+ "compiler-target",
+ "compiler-types",
+ "data-binary-jvm",
+ "data-binary-odin",
+ "data-binary-pe",
+ "data-binary-wasm",
+ "data-text-core",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
+name = "compiler-optimize"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "compiler-types",
+ "serde",
+]
+
+[[package]]
+name = "compiler-planning"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "compiler-optimize",
+ "compiler-target",
+ "compiler-types",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "compiler-target"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "compiler-types",
+ "serde",
+]
+
+[[package]]
+name = "compiler-types"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "serde",
+ "sha2",
+]
+
+[[package]]
+name = "const-oid"
+version = "0.10.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a"
+
+[[package]]
 name = "convert_case"
 version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -114,10 +188,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "cpufeatures"
+version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566"
+dependencies = [
+ "libc",
+]
+
+[[package]]
 name = "crossbeam-utils"
 version = "0.8.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6"
+
+[[package]]
+name = "crypto-common"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453"
+dependencies = [
+ "hybrid-array",
+]
 
 [[package]]
 name = "ctor"
@@ -143,14 +235,84 @@ dependencies = [
 ]
 
 [[package]]
+name = "data-binary-core"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "boost-harness",
+]
+
+[[package]]
+name = "data-binary-jvm"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "boost-source",
+ "data-binary-core",
+ "data-binary-zip",
+ "serde",
+]
+
+[[package]]
+name = "data-binary-odin"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "serde",
+ "sha2",
+]
+
+[[package]]
+name = "data-binary-pe"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "serde",
+]
+
+[[package]]
+name = "data-binary-wasm"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "data-encoding",
+ "serde",
+]
+
+[[package]]
+name = "data-binary-zip"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "boost-source",
+ "data-binary-core",
+ "data-checksum",
+ "data-compression",
+]
+
+[[package]]
 name = "data-checksum"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+
+[[package]]
+name = "data-compression"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
+dependencies = [
+ "data-binary-core",
+ "data-checksum",
+]
+
+[[package]]
+name = "data-encoding"
+version = "0.1.0"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 
 [[package]]
 name = "data-text-core"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-fs",
  "boost-source",
@@ -161,7 +323,7 @@ dependencies = [
 [[package]]
 name = "data-text-lua"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "data-text-core",
  "data-text-pretty",
@@ -171,7 +333,7 @@ dependencies = [
 [[package]]
 name = "data-text-pretty"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "data-text-core",
  "language-macro",
@@ -182,7 +344,7 @@ dependencies = [
 [[package]]
 name = "data-text-resolver"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "dashmap",
  "data-text-core",
@@ -194,10 +356,21 @@ dependencies = [
 [[package]]
 name = "data-text-symbols"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "data-text-core",
  "serde",
+]
+
+[[package]]
+name = "digest"
+version = "0.11.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2"
+dependencies = [
+ "block-buffer",
+ "const-oid",
+ "crypto-common",
 ]
 
 [[package]]
@@ -325,6 +498,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e5274423e17b7c9fc20b6e7e208532f9b19825d82dfd615708b70edd83df41f1"
 
 [[package]]
+name = "hybrid-array"
+version = "0.4.15"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17"
+dependencies = [
+ "typenum",
+]
+
+[[package]]
 name = "icu_collections"
 version = "2.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -437,8 +619,10 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 [[package]]
 name = "language-lua"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
+ "compiler-emitter",
+ "compiler-target",
  "data-text-core",
  "data-text-lua",
  "futures",
@@ -450,7 +634,7 @@ dependencies = [
 [[package]]
 name = "language-macro"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -460,7 +644,7 @@ dependencies = [
 [[package]]
 name = "language-mcp"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "data-text-core",
  "data-text-symbols",
@@ -475,7 +659,7 @@ dependencies = [
 [[package]]
 name = "language-semantic-search"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "data-text-core",
  "serde",
@@ -485,7 +669,7 @@ dependencies = [
 [[package]]
 name = "language-server"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "boost-harness",
  "dashmap",
@@ -539,6 +723,7 @@ dependencies = [
 name = "lua-napi"
 version = "0.1.0"
 dependencies = [
+ "compiler-target",
  "data-text-core",
  "data-text-lua",
  "language-lua",
@@ -767,6 +952,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "sha2"
+version = "0.11.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
+dependencies = [
+ "cfg-if",
+ "cpufeatures",
+ "digest",
+]
+
+[[package]]
 name = "signal-hook-registry"
 version = "1.4.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -865,6 +1061,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "typenum"
+version = "1.20.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
+
+[[package]]
 name = "unicode-ident"
 version = "1.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -879,12 +1081,12 @@ checksum = "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
 [[package]]
 name = "unicode-types"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 
 [[package]]
 name = "unicode-width"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=08b77a39e67b5a074a05f0a8ee5269670f336f4a#08b77a39e67b5a074a05f0a8ee5269670f336f4a"
+source = "git+https://github.com/oovm/boost.rs?rev=886e8770545f2b9edf5bc18cbc745db33d3132aa#886e8770545f2b9edf5bc18cbc745db33d3132aa"
 dependencies = [
  "unicode-types",
 ]

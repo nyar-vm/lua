@@ -1,5 +1,4 @@
 packages:
-  - 'packages/*'
-  - 'packages/lua.ts/platforms/*'
-  - 'packages/lua.ts/packages/*'
-  - 'packages/lua.ts/homepage'
+  - 'projects/lua.ts/platforms/*'
+  - 'projects/lua.ts/packages/*'
+  - 'projects/lua.ts/homepage'

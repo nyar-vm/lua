@@ -33,13 +33,13 @@ jobs:
       - name: Build JS packages
         run: pnpm build:js
       - name: Build native addon
-        run: node scripts/build.mjs napi
+        run: node scripts/build-napi.mjs napi
       - name: CLI smoke test
         run: |
           printf 'local x = 1\n' > "$RUNNER_TEMP/smoke.lua"
-          node packages/lua.ts/packages/lua/bin/lua.mjs version
-          node packages/lua.ts/packages/lua/bin/lua.mjs parse "$RUNNER_TEMP/smoke.lua"
-          node packages/lua.ts/packages/lua-harness/bin/lua-harness.mjs check "$RUNNER_TEMP/smoke.lua"
+          node projects/lua.ts/packages/lua/bin/lua.mjs version
+          node projects/lua.ts/packages/lua/bin/lua.mjs parse "$RUNNER_TEMP/smoke.lua"
+          node projects/lua.ts/packages/lua-harness/bin/lua-harness.mjs check "$RUNNER_TEMP/smoke.lua"
 
   homepage:
     name: Homepage and docs

@@ -35,7 +35,7 @@ one addon.
 
 ```bash
 pnpm install
-pnpm build                       # node scripts/build.mjs napi && build:js
+pnpm build                       # node scripts/build-napi.mjs napi && build:js
 pnpm -r publish --dry-run --no-git-checks
 ```
 
@@ -48,7 +48,7 @@ npm rendering.
 `.github/workflows/publish-npm.yml` is manual (`workflow_dispatch`). It:
 
 1. builds the addon on `ubuntu-latest`, `windows-latest`, `macos-13`, `macos-14`;
-2. uploads each `packages/lua.ts/platforms/lua-*/lib/*.node`;
+2. uploads each `projects/lua.ts/platforms/lua-*/lib/*.node`;
 3. downloads all artifacts into one checkout and runs `pnpm -r publish`.
 
 Required secret: `NPM_TOKEN` (npm automation token). Without it the manual job
