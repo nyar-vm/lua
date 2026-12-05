@@ -15,10 +15,10 @@ repository = "https://github.com/nyar-vm/lua"
 [workspace.dependencies]
 # The Lua language implementation lives in Boost `language.lua` (parser in `data.text.lua`).
 # This repository owns only the Node-API export layer.
-language-lua = { git = "https://github.com/oovm/boost.rs", rev = "886e8770545f2b9edf5bc18cbc745db33d3132aa" }
-data-text-core = { git = "https://github.com/oovm/boost.rs", rev = "886e8770545f2b9edf5bc18cbc745db33d3132aa" }
-data-text-lua = { git = "https://github.com/oovm/boost.rs", rev = "886e8770545f2b9edf5bc18cbc745db33d3132aa" }
-compiler-target = { git = "https://github.com/oovm/boost.rs", rev = "886e8770545f2b9edf5bc18cbc745db33d3132aa" }
+language-lua = { git = "https://github.com/oovm/boost.rs", rev = "7470aa366df25aa0781eca275ce372df38053a11" }
+data-text-core = { git = "https://github.com/oovm/boost.rs", rev = "7470aa366df25aa0781eca275ce372df38053a11" }
+data-text-lua = { git = "https://github.com/oovm/boost.rs", rev = "7470aa366df25aa0781eca275ce372df38053a11" }
+compiler-target = { git = "https://github.com/oovm/boost.rs", rev = "7470aa366df25aa0781eca275ce372df38053a11" }
 
 napi = { version = "3.16.2", default-features = true, features = ["napi4"] }
 napi-derive = "3.7.1"
