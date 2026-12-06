@@ -20,7 +20,7 @@ dependencies = [
 [[package]]
 name = "boost-collection"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-collection-macro",
 ]
@@ -28,7 +28,7 @@ dependencies = [
 [[package]]
 name = "boost-collection-macro"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -38,12 +38,12 @@ dependencies = [
 [[package]]
 name = "boost-console"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 
 [[package]]
 name = "boost-fs"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-random",
 ]
@@ -51,7 +51,7 @@ dependencies = [
 [[package]]
 name = "boost-harness"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-console",
  "boost-harness-macro",
@@ -65,7 +65,7 @@ dependencies = [
 [[package]]
 name = "boost-harness-macro"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -75,7 +75,7 @@ dependencies = [
 [[package]]
 name = "boost-math"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-collection",
 ]
@@ -83,7 +83,7 @@ dependencies = [
 [[package]]
 name = "boost-random"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-math",
 ]
@@ -91,7 +91,7 @@ dependencies = [
 [[package]]
 name = "boost-source"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "serde",
 ]
@@ -99,7 +99,7 @@ dependencies = [
 [[package]]
 name = "boost-terminal"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 
 [[package]]
 name = "bytes"
@@ -116,7 +116,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 [[package]]
 name = "compiler-emitter"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-collection",
  "boost-math",
@@ -136,7 +136,7 @@ dependencies = [
 [[package]]
 name = "compiler-optimize"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "compiler-types",
  "serde",
@@ -145,7 +145,7 @@ dependencies = [
 [[package]]
 name = "compiler-planning"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "compiler-optimize",
  "compiler-target",
@@ -157,7 +157,7 @@ dependencies = [
 [[package]]
 name = "compiler-target"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "compiler-types",
  "serde",
@@ -166,7 +166,7 @@ dependencies = [
 [[package]]
 name = "compiler-types"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "serde",
  "sha2",
@@ -237,7 +237,7 @@ dependencies = [
 [[package]]
 name = "data-binary-core"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-harness",
 ]
@@ -245,7 +245,7 @@ dependencies = [
 [[package]]
 name = "data-binary-jvm"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-source",
  "data-binary-core",
@@ -256,7 +256,7 @@ dependencies = [
 [[package]]
 name = "data-binary-odin"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "serde",
  "sha2",
@@ -265,7 +265,7 @@ dependencies = [
 [[package]]
 name = "data-binary-pe"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "serde",
 ]
@@ -273,7 +273,7 @@ dependencies = [
 [[package]]
 name = "data-binary-wasm"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-encoding",
  "serde",
@@ -282,7 +282,7 @@ dependencies = [
 [[package]]
 name = "data-binary-zip"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-source",
  "data-binary-core",
@@ -293,12 +293,12 @@ dependencies = [
 [[package]]
 name = "data-checksum"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 
 [[package]]
 name = "data-compression"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-binary-core",
  "data-checksum",
@@ -307,12 +307,12 @@ dependencies = [
 [[package]]
 name = "data-encoding"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 
 [[package]]
 name = "data-text-core"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-fs",
  "boost-source",
@@ -323,7 +323,7 @@ dependencies = [
 [[package]]
 name = "data-text-lua"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-text-core",
  "data-text-pretty",
@@ -333,7 +333,7 @@ dependencies = [
 [[package]]
 name = "data-text-pretty"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-text-core",
  "language-macro",
@@ -344,7 +344,7 @@ dependencies = [
 [[package]]
 name = "data-text-resolver"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "dashmap",
  "data-text-core",
@@ -356,7 +356,7 @@ dependencies = [
 [[package]]
 name = "data-text-symbols"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-text-core",
  "serde",
@@ -619,7 +619,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 [[package]]
 name = "language-lua"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "compiler-emitter",
  "compiler-target",
@@ -634,7 +634,7 @@ dependencies = [
 [[package]]
 name = "language-macro"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -644,7 +644,7 @@ dependencies = [
 [[package]]
 name = "language-mcp"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-text-core",
  "data-text-symbols",
@@ -659,7 +659,7 @@ dependencies = [
 [[package]]
 name = "language-semantic-search"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "data-text-core",
  "serde",
@@ -669,7 +669,7 @@ dependencies = [
 [[package]]
 name = "language-server"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "boost-harness",
  "dashmap",
@@ -1081,12 +1081,12 @@ checksum = "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
 [[package]]
 name = "unicode-types"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 
 [[package]]
 name = "unicode-width"
 version = "0.1.0"
-source = "git+https://github.com/oovm/boost.rs?rev=b8277e539eb02e50d45ab07f138ba08f4139618a#b8277e539eb02e50d45ab07f138ba08f4139618a"
+source = "git+https://github.com/oovm/boost.rs?rev=2494236dc250298223fa22b77c0be85d31cc17cd#2494236dc250298223fa22b77c0be85d31cc17cd"
 dependencies = [
  "unicode-types",
 ]
